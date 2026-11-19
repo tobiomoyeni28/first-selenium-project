@@ -1,0 +1,27 @@
+{
+  "name": "seleniumproject",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "node.js": "^0.0.1-security",
+    "selenium-webdriver": "^4.51.0"
+  },
+  "devDependencies": {
+    "@types/chai": "^4.3.20",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "^26.6.6",
+    "@types/selenium-webdriver": "^4.35.7",
+    "chai": "^4.5.0",
+    "mocha": "^11.8.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^7.0.2"
+  }
+}
